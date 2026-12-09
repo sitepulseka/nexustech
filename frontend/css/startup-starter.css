@@ -1,0 +1,240 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: #f5f7ff;
+    line-height: 1.6;
+}
+
+.topbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #202538;
+    background: #0c1020;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #aab1c5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.top-button {
+    text-decoration: none;
+    color: white;
+    background: #6755ed;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.welcome {
+    max-width: 720px;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    color: #8d7dff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.welcome h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.15;
+    margin: 18px 0;
+    letter-spacing: -2px;
+}
+
+.welcome h1 span {
+    color: #9384ff;
+}
+
+.welcome p {
+    color: #a4abc0;
+    font-size: 17px;
+    max-width: 600px;
+}
+
+.progress-card {
+    background: linear-gradient(110deg, #191b3c, #17152e);
+    border: 1px solid #34305f;
+    border-radius: 16px;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+    gap: 20px;
+}
+
+.progress-card h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.progress-card p {
+    color: #a9aec2;
+    font-size: 14px;
+}
+
+.progress-number {
+    font-size: 35px;
+    font-weight: 800;
+    color: #a99dff;
+}
+
+.progress-number small {
+    font-size: 14px;
+    color: #88849e;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-top: 5px;
+}
+
+.tool-count {
+    color: #a4abc0;
+    font-size: 13px;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tool-card {
+    position: relative;
+    background: #111625;
+    border: 1px solid #252e43;
+    border-radius: 14px;
+    padding: 28px;
+    min-height: 250px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.tool-card:hover {
+    transform: translateY(-4px);
+    border-color: #7565ed;
+}
+
+.tool-icon {
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.tool-number {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+    color: #596078;
+    font-size: 13px;
+}
+
+.tool-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.tool-card p {
+    color: #a4abc0;
+    font-size: 14px;
+    max-width: 440px;
+    margin-bottom: 20px;
+}
+
+.tool-link {
+    color: #a99dff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.tool-link span {
+    margin-left: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #202538;
+    color: #737c94;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .top-button {
+        display: none;
+    }
+
+    main {
+        padding: 50px 18px;
+    }
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-card {
+        padding: 22px;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+}

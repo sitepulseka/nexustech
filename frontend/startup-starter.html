@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Starter | NexusTech</title>
+    <link rel="stylesheet" href="css/startup-starter.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="index.html" class="logo">NexusTech</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#tools">Startup Tools</a>
+        </nav>
+        <a href="#tools" class="top-button">Get Started</a>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <span class="eyebrow">NEXUSTECH • STARTUP STARTER</span>
+            <h1>Turn your idea into a <span>real startup.</span></h1>
+            <p>Everything you need to research, plan, brand, and launch your startup — all in one place.</p>
+        </section>
+
+        <section class="progress-card">
+            <div>
+                <h2>Your startup journey starts here</h2>
+                <p>Choose a tool below and take your first step.</p>
+            </div>
+            <div class="progress-number">01 <small>/ 04</small></div>
+        </section>
+
+        <section class="tools-section" id="tools">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR WORKSPACE</span>
+                    <h2>Startup tools</h2>
+                </div>
+                <span class="tool-count">4 tools planned</span>
+            </div>
+
+            <div class="tools-grid">
+
+                <article class="tool-card">
+                    <div class="tool-icon">🔍</div>
+                    <span class="tool-number">01</span>
+                    <h3>Startup Idea Analyzer</h3>
+                    <p>Evaluate your idea, understand its potential, identify risks, and explore your target market.</p>
+                    <a href="#" class="tool-link">Coming next <span>→</span></a>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon">📋</div>
+                    <span class="tool-number">02</span>
+                    <h3>Business Plan Generator</h3>
+                    <p>Turn your idea into a structured business plan with goals, strategy, and financial estimates.</p>
+                    <a href="#" class="tool-link">Coming soon <span>→</span></a>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon">✨</div>
+                    <span class="tool-number">03</span>
+                    <h3>Name & Branding Generator</h3>
+                    <p>Discover business names, taglines, brand personality, and visual direction.</p>
+                    <a href="#" class="tool-link">Coming soon <span>→</span></a>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon">🗺️</div>
+                    <span class="tool-number">04</span>
+                    <h3>Startup Roadmap Generator</h3>
+                    <p>Get an actionable roadmap to move from your first idea toward launching your business.</p>
+                    <a href="#" class="tool-link">Coming soon <span>→</span></a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> NexusTech. Build something meaningful.</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

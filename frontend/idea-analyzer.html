@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Idea Analyzer | NexusTech</title>
+    <link rel="stylesheet" href="css/idea-analyzer.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">NexusTech</a>
+    <nav>
+        <a href="startup-starter.html">Startup Starter</a>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <a href="startup-starter.html" class="back-link">← Back to Startup Starter</a>
+
+    <section class="intro">
+        <span class="eyebrow">STARTUP STARTER TOOL 01</span>
+        <h1>Analyze your <span>startup idea.</span></h1>
+        <p>Explore your idea's potential, target customers, competition, challenges, and possible next steps.</p>
+    </section>
+
+    <section class="analyzer-layout">
+
+        <form id="ideaForm" class="idea-form">
+
+            <h2>Tell us about your idea</h2>
+            <p class="form-description">Give us enough detail to produce a useful initial assessment.</p>
+
+            <label for="idea">Your startup idea</label>
+            <textarea
+                id="idea"
+                name="idea"
+                placeholder="Example: An AI platform that helps small businesses create professional websites..."
+                required
+                minlength="20"
+                maxlength="3000"></textarea>
+
+            <label for="audience">Who are your target customers?</label>
+            <input
+                type="text"
+                id="audience"
+                name="audience"
+                placeholder="Example: Small business owners, students, freelancers"
+                required
+                maxlength="300">
+
+            <label for="industry">Industry</label>
+            <select id="industry" name="industry" required>
+                <option value="">Select an industry</option>
+                <option value="Technology">Technology</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Education">Education</option>
+                <option value="Healthcare">Healthcare</option>
+                <option value="Finance">Finance</option>
+                <option value="E-commerce">E-commerce</option>
+                <option value="Food and Beverage">Food and Beverage</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="budget">Estimated starting budget</label>
+            <select id="budget" name="budget" required>
+                <option value="">Select your budget</option>
+                <option value="Under $500">Under $500</option>
+                <option value="$500–$2,000">$500–$2,000</option>
+                <option value="$2,000–$10,000">$2,000–$10,000</option>
+                <option value="$10,000–$50,000">$10,000–$50,000</option>
+                <option value="Above $50,000">Above $50,000</option>
+            </select>
+
+            <button type="submit" id="analyzeButton">
+                Analyze My Idea <span>→</span>
+            </button>
+
+            <p class="privacy-note">Your idea is submitted for analysis. Avoid including passwords or confidential information.</p>
+
+        </form>
+
+        <aside class="info-panel">
+            <div class="info-icon">✦</div>
+            <h2>What you'll discover</h2>
+
+            <div class="info-item">
+                <span>01</span>
+                <div>
+                    <h3>Idea evaluation</h3>
+                    <p>Understand the problem your idea aims to solve.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>02</span>
+                <div>
+                    <h3>Target market</h3>
+                    <p>Explore who might need your product or service.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>03</span>
+                <div>
+                    <h3>Risks and challenges</h3>
+                    <p>Identify assumptions and potential obstacles.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>04</span>
+                <div>
+                    <h3>Recommended next steps</h3>
+                    <p>Find practical ways to validate your idea.</p>
+                </div>
+            </div>
+        </aside>
+
+    </section>
+
+    <section id="resultSection" class="result-section" hidden>
+        <h2>Your startup analysis</h2>
+        <div id="resultContent"></div>
+    </section>
+
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/idea-analyzer.js"></script>
+
+</body>
+</html>
